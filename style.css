@@ -434,9 +434,9 @@ h8{
     padding: 1.125rem 0;
 }
 
-.fa-heart-o{
+/* .fa-heart-o{
     color: red;
-}
+} */
 
 @media(max-width: 50rem){
     .cta h4{
